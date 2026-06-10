@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Model checkpoints and large files
+checkpoints/*.pt
+*.tar.gz
+*.zip
+
+# Datasets
+datasets/
+dataset/
+
+# Uploaded images from the web app gallery
+gallery/
+
+# Uploaded videos from the web app
+uploads_videos/
+
+# OS and editor junk
+.DS_Store
+
+# Model weights
+*.pt

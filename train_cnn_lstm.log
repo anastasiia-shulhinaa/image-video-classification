@@ -1,0 +1,16 @@
+
+============================================================
+  Model   : CNN_LSTM (efficientnet_b0, frozen + LSTM)
+  Epochs  : 10  LR: 1e-04 (uniform)
+  Batch   : 8  Patience: 5  WD: 1e-4
+  Device  : cuda
+============================================================
+Loading HF video index (max_per_class=500)...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Repo card metadata block was not found. Setting CardData to empty.
+[train] 700 videos — REAL: 350  FAKE: 350
+Loading HF video index (max_per_class=500)...
+Repo card metadata block was not found. Setting CardData to empty.
+[val] 150 videos — REAL: 70  FAKE: 80
+[CnnMeanPool] backbone=efficientnet_b0  frozen=3.60M  tuned_cnn=0.41M  head=0.00M
+Epoch 01/10 train:   0%|          | 0/88 [00:00<?, ?it/s]Epoch 01/10 train:   1%|          | 1/88 [01:15<1:49:47, 75.71s/it]Epoch 01/10 train:   5%|▍         | 4/88 [01:15<20:05, 14.36s/it]  Epoch 01/10 train:   5%|▍         | 4/88 [01:30<20:05, 14.36s/it]Epoch 01/10 train:   6%|▌         | 5/88 [02:06<33:52, 24.49s/it]Epoch 01/10 train:   7%|▋         | 6/88 [02:06<23:58, 17.55s/it]Epoch 01/10 train:   9%|▉         | 8/88 [02:06<12:56,  9.71s/it]Epoch 01/10 train:   9%|▉         | 8/88 [02:20<12:56,  9.71s/it]Epoch 01/10 train:  10%|█         | 9/88 [02:59<26:25, 20.07s/it]Epoch 01/10 train:  12%|█▎        | 11/88 [02:59<15:14, 11.87s/it]Epoch 01/10 train:  12%|█▎        | 11/88 [03:10<15:14, 11.87s/it]Epoch 01/10 train:  15%|█▍        | 13/88 [03:48<20:40, 16.54s/it]Epoch 01/10 train:  16%|█▌        | 14/88 [03:53<17:23, 14.10s/it]Epoch 01/10 train:  16%|█▌        | 14/88 [04:10<17:23, 14.10s/it]Epoch 01/10 train:  19%|█▉        | 17/88 [04:40<17:38, 14.91s/it]
